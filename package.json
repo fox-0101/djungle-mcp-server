@@ -1,0 +1,14 @@
+{
+  "name": "djungle-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Djungle Agent OS",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@notionhq/client": "^5.17.0"
+  }
+}
